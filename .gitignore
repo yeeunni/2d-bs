@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Built CUDA extensions (rebuild with: bash scripts/build_ext.sh)
+*.so
+build/
+dist/
+
+# Training / evaluation outputs (scripts/run.sh writes to ./output, often a symlink)
+/output
+*.log
+
+# Editor
+.vscode/

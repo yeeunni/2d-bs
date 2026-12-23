@@ -1,0 +1,16 @@
+# Python packages 2D-DBS imports, plus what the in-place extension build needs (setuptools, wheel). torch / torchvision with
+# CUDA come first (pytorch.org), the CUDA extensions last (scripts/build_ext.sh). The env 2dbeta already has all of these.
+# Versions in 2dbeta (Python 3.8.20): matplotlib==3.7.5 mediapy==1.1.2 numpy==1.24.4 open3d==0.18.0 opencv-python==5.0.0.93 pillow==10.2.0 plyfile==1.0.3 scikit-image==0.21.0 scipy==1.10.1 setuptools==75.1.0 torch==2.0.0 torchvision==0.15.0 tqdm==4.66.2 trimesh==4.3.2 wheel==0.45.1
+numpy
+pillow
+opencv-python
+matplotlib
+tqdm
+plyfile
+scipy
+scikit-image
+trimesh
+open3d
+mediapy
+setuptools
+wheel
